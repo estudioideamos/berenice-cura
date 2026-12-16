@@ -36,7 +36,7 @@ export function Footer() {
             </text>
           </svg>
           <span className="footer-cta__core" aria-hidden="true">
-            <img src={`${import.meta.env.BASE_URL}assets/isotipo-accsht-clean.png`} width="640" height="896" alt="" />
+            <img decoding="async" src={`${import.meta.env.BASE_URL}assets/isotipo-accsht-clean.png`} loading="lazy" width="640" height="896" alt="" />
           </span>
         </a>
       </section>
@@ -93,13 +93,13 @@ export function Footer() {
       <div className="footer-bottom shell">
         <p>© {new Date().getFullYear()} {association.name}.</p>
         <div className="footer-seal" aria-label="ACCSHT, desde 2024">
-          <img src={`${import.meta.env.BASE_URL}assets/isotipo-accsht-clean.png`} width="640" height="896" alt="" aria-hidden="true" />
+          <img decoding="async" src={`${import.meta.env.BASE_URL}assets/isotipo-accsht-clean.png`} loading="lazy" width="640" height="896" alt="" aria-hidden="true" />
           <small>ASOCIACIÓN CIVIL · DESDE 2024</small>
         </div>
         <p className="footer-credit">
           <span>Un puente digital creado por</span>
           <a href="https://ideamos.com.ar" target="_blank" rel="noopener">
-            <img src={`${import.meta.env.BASE_URL}assets/ideamos-logo.webp`} width="870" height="213" loading="lazy" alt="Ideamos" />
+            <img decoding="async" src={`${import.meta.env.BASE_URL}assets/ideamos-logo.webp`} width="870" height="213" loading="lazy" alt="Ideamos" />
           </a>
         </p>
       </div>
